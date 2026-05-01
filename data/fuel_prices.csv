@@ -1,0 +1,116 @@
+OPIS Truckstop ID,Truckstop Name,Address,City,State,Rack ID,Retail Price
+1,Love's Travel Stop #001,1000 I-40 Exit 85,Amarillo,TX,AMA,3.459
+2,Pilot Flying J #002,2500 Highway 66,Albuquerque,NM,ABQ,3.389
+3,Flying J #003,500 E Interstate 70,Salina,KS,SAL,3.299
+4,Loves #004,1234 W US-30,North Platte,NE,NKN,3.199
+5,Pilot #005,7890 I-80 Exit 300,Des Moines,IA,DSM,3.249
+6,TA #006,4321 I-70 Exit 210,Columbia,MO,COU,3.279
+7,Loves #007,9999 I-44 Exit 77,Springfield,MO,SGF,3.219
+8,Petro #008,1111 I-55 N,Memphis,TN,MEM,3.149
+9,Pilot #009,2222 I-75 Exit 104,Chattanooga,TN,CHA,3.179
+10,Flying J #010,3333 I-285 Exit 62,Atlanta,GA,ATL,3.099
+11,TA #011,4444 I-95 Exit 200,Florence,SC,FLO,3.189
+12,Loves #012,5555 I-95 Exit 150,Rocky Mount,NC,RWI,3.209
+13,Petro #013,6666 I-85 Exit 90,Durham,NC,RDU,3.219
+14,Pilot #014,7777 I-95 Exit 350,Richmond,VA,RIC,3.299
+15,Flying J #015,8888 I-95 Exit 500,Baltimore,MD,BWI,3.459
+16,TA #016,9999 I-95 Exit 600,Philadelphia,PA,PHL,3.499
+17,Loves #017,1010 I-95 Exit 700,New York,NY,NYC,3.799
+18,Pilot #018,2020 I-90 Exit 10,Albany,NY,ALB,3.589
+19,Flying J #019,3030 I-90 Exit 100,Syracuse,NY,SYR,3.549
+20,Petro #020,4040 I-90 Exit 200,Buffalo,NY,BUF,3.489
+21,TA #021,5050 I-90 Exit 300,Cleveland,OH,CLE,3.349
+22,Loves #022,6060 I-80 Exit 150,Toledo,OH,TOL,3.319
+23,Pilot #023,7070 I-94 Exit 100,Detroit,MI,DTW,3.399
+24,Flying J #024,8080 I-94 Exit 200,Kalamazoo,MI,AZO,3.359
+25,Petro #025,9090 I-90 Exit 80,Chicago,IL,MDW,3.449
+26,TA #026,1234 I-90 Exit 50,Gary,IN,GYY,3.409
+27,Loves #027,2345 I-65 Exit 200,Indianapolis,IN,IND,3.299
+28,Pilot #028,3456 I-65 Exit 100,Louisville,KY,SDF,3.249
+29,Flying J #029,4567 I-71 Exit 70,Cincinnati,OH,CVG,3.309
+30,Petro #030,5678 I-75 Exit 200,Dayton,OH,DAY,3.329
+31,TA #031,6789 I-71 Exit 50,Columbus,OH,CMH,3.339
+32,Loves #032,7890 I-70 Exit 180,Pittsburgh,PA,PIT,3.479
+33,Pilot #033,8901 I-76 Exit 10,Harrisburg,PA,MDT,3.469
+34,Flying J #034,1111 I-78 Exit 20,Allentown,PA,ABE,3.489
+35,Petro #035,2222 I-80 Exit 300,Scranton,PA,AVP,3.509
+36,TA #036,3333 I-84 Exit 10,Hartford,CT,BDL,3.699
+37,Loves #037,4444 I-91 Exit 30,Springfield,MA,CEF,3.749
+38,Pilot #038,5555 I-93 Exit 50,Manchester,NH,MHT,3.699
+39,Flying J #039,6666 I-95 Exit 10,Portland,ME,PWM,3.729
+40,Petro #040,7777 I-95 Exit 100,Providence,RI,PVD,3.679
+41,TA #041,8888 I-93 Exit 10,Boston,MA,BOS,3.799
+42,Loves #042,1111 I-90 Exit 400,Worcester,MA,ORH,3.749
+43,Pilot #043,9999 I-90 Exit 3,Seattle,WA,SEA,3.899
+44,Flying J #044,1234 I-5 Exit 200,Portland,OR,PDX,3.799
+45,Petro #045,2345 I-5 Exit 100,Medford,OR,MFR,3.749
+46,TA #046,3456 I-5 Exit 700,Sacramento,CA,SMF,4.299
+47,Loves #047,4567 I-5 Exit 500,Fresno,CA,FAT,4.199
+48,Pilot #048,5678 I-5 Exit 100,Los Angeles,CA,LAX,4.499
+49,Flying J #049,6789 I-15 Exit 50,San Diego,CA,SAN,4.449
+50,Petro #050,7890 I-10 Exit 200,Tucson,AZ,TUS,3.499
+51,TA #051,8901 I-10 Exit 100,El Paso,TX,ELP,3.279
+52,Loves #052,1234 I-10 Exit 500,San Antonio,TX,SAT,3.099
+53,Pilot #053,2345 I-35 Exit 300,Austin,TX,AUS,3.119
+54,Flying J #054,3456 I-35 Exit 100,Dallas,TX,DAL,3.149
+55,Petro #055,4567 I-30 Exit 50,Ft Smith,AR,FSM,3.049
+56,TA #056,5678 I-40 Exit 200,Little Rock,AR,LIT,3.079
+57,Loves #057,6789 I-55 Exit 100,Jackson,MS,JAN,2.999
+58,Pilot #058,7890 I-20 Exit 50,Shreveport,LA,SHV,3.029
+59,Flying J #059,8901 I-10 Exit 200,Baton Rouge,LA,BTR,3.049
+60,Petro #060,9999 I-10 Exit 300,New Orleans,LA,MSY,3.099
+61,TA #061,1111 I-59 Exit 100,Meridian,MS,MEI,3.019
+62,Loves #062,2222 I-20 Exit 200,Birmingham,AL,BHM,3.029
+63,Pilot #063,3333 I-65 Exit 300,Huntsville,AL,HSV,3.039
+64,Flying J #064,4444 I-24 Exit 50,Nashville,TN,BNA,3.079
+65,Petro #065,5555 I-40 Exit 300,Knoxville,TN,TYS,3.099
+66,TA #066,6666 I-26 Exit 50,Asheville,NC,AVL,3.159
+67,Loves #067,7777 I-77 Exit 10,Charlotte,NC,CLT,3.199
+68,Pilot #068,8888 I-85 Exit 200,Greenville,SC,GSP,3.169
+69,Flying J #069,9999 I-26 Exit 100,Columbia,SC,CAE,3.179
+70,Petro #070,1111 I-95 Exit 50,Savannah,GA,SAV,3.129
+71,TA #071,2222 I-95 Exit 10,Jacksonville,FL,JAX,3.199
+72,Loves #072,3333 I-75 Exit 200,Gainesville,FL,GNV,3.259
+73,Pilot #073,4444 I-4 Exit 50,Orlando,FL,MCO,3.299
+74,Flying J #074,5555 I-75 Exit 50,Tampa,FL,TPA,3.279
+75,Petro #075,6666 I-75 Exit 10,Miami,FL,MIA,3.449
+76,TA #076,7777 I-10 Exit 100,Pensacola,FL,PNS,3.079
+77,Loves #077,8888 I-10 Exit 200,Mobile,AL,MOB,3.059
+78,Pilot #078,9999 I-10 Exit 400,Gulfport,MS,GPT,3.039
+79,Flying J #079,1234 I-40 Exit 150,Oklahoma City,OK,OKC,3.079
+80,Petro #080,2345 I-44 Exit 100,Tulsa,OK,TUL,3.059
+81,TA #081,3456 I-70 Exit 300,Hays,KS,HYS,3.169
+82,Loves #082,4567 I-70 Exit 100,Topeka,KS,TOP,3.199
+83,Pilot #083,5678 I-29 Exit 100,Sioux City,IA,SUX,3.219
+84,Flying J #084,6789 I-90 Exit 50,Sioux Falls,SD,FSD,3.249
+85,Petro #085,7890 I-90 Exit 200,Rapid City,SD,RAP,3.299
+86,TA #086,8901 I-90 Exit 300,Billings,MT,BIL,3.399
+87,Loves #087,9999 I-90 Exit 100,Missoula,MT,MSO,3.449
+88,Pilot #088,1111 I-84 Exit 100,Boise,ID,BOI,3.599
+89,Flying J #089,2222 I-15 Exit 300,Salt Lake City,UT,SLC,3.499
+90,Petro #090,3333 I-15 Exit 100,Provo,UT,PVU,3.479
+91,TA #091,4444 I-80 Exit 300,Reno,NV,RNO,3.799
+92,Loves #092,5555 I-15 Exit 200,Las Vegas,NV,LAS,3.699
+93,Pilot #093,6666 I-40 Exit 100,Flagstaff,AZ,FLG,3.549
+94,Flying J #094,7777 I-25 Exit 200,Albuquerque,NM,ABQ2,3.389
+95,Petro #095,8888 I-25 Exit 300,Santa Fe,NM,SAF,3.409
+96,TA #096,9999 I-25 Exit 100,Pueblo,CO,PUB,3.349
+97,Loves #097,1111 I-70 Exit 200,Denver,CO,DEN,3.399
+98,Pilot #098,2222 I-76 Exit 100,Fort Collins,CO,FNL,3.379
+99,Flying J #099,3333 I-80 Exit 200,Cheyenne,WY,CYS,3.349
+100,Petro #100,4444 I-90 Exit 50,Sheridan,WY,SHR,3.379
+101,TA #101,1001 I-94 Exit 250,Fargo,ND,FAR,3.269
+102,Loves #102,2002 I-94 Exit 150,Bismarck,ND,BIS,3.289
+103,Pilot #103,3003 I-90 Exit 30,Brookings,SD,BKX,3.239
+104,Flying J #104,4004 I-35 Exit 200,Kansas City,MO,MCI,3.239
+105,Petro #105,5005 I-55 Exit 10,St Louis,MO,STL,3.259
+106,TA #106,6006 I-57 Exit 200,Champaign,IL,CMI,3.279
+107,Loves #107,7007 I-74 Exit 100,Bloomington,IL,BMI,3.289
+108,Pilot #108,8008 I-39 Exit 100,Rockford,IL,RFD,3.309
+109,Flying J #109,9009 I-94 Exit 50,Milwaukee,WI,MKE,3.369
+110,Petro #110,1010 I-90 Exit 150,Madison,WI,MSN,3.359
+111,TA #111,1112 I-90 Exit 100,La Crosse,WI,LSE,3.339
+112,Loves #112,2223 I-35 Exit 50,Rochester,MN,RST,3.309
+113,Pilot #113,3334 I-35 Exit 200,Minneapolis,MN,MSP,3.349
+114,Flying J #114,4445 I-94 Exit 50,St Cloud,MN,STC,3.329
+115,Petro #115,5556 I-90 Exit 25,Worthington,MN,OTG,3.299

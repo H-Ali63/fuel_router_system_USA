@@ -1,0 +1,7 @@
+Django==5.1.4
+djangorestframework==3.15.2
+openrouteservice==2.3.3
+requests==2.32.3
+geopy==2.4.1
+pandas==2.2.3
+python-dotenv==1.0.1
